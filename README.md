@@ -1,10 +1,10 @@
-# 🛡️ GoodbyeDPI Turkey - GameSafe Edition
+# 🛡️ GoodbyeDPI Turkey - Safe Edition
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-blue?style=for-the-badge&logo=windows)](https://github.com/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-green?style=for-the-badge)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Working%20%26%20Tested-brightgreen?style=for-the-badge)](https://github.com/)
 
-**GoodbyeDPI Turkey GameSafe**, Türkiye'de uygulanan internet erişim engellerini aşarken; oyunlarda (MSP, Valorant, CS2 vb.), bankacılık uygulamalarında ve günlük internet sitelerinde yaşanan **bağlantı kopmalarını, ping artışını ve oturum açma hatalarını tamamen çözen** özel yapılandırılmış bir çözümdür.
+**GoodbyeDPI Turkey Safe**, Türkiye'de uygulanan internet erişim engellerini aşarken; oyunlarda (MSP, Valorant, CS2 vb.), bankacılık uygulamalarında ve günlük internet sitelerinde yaşanan **bağlantı kopmalarını, ping artışını ve oturum açma hatalarını tamamen çözen** özel yapılandırılmış bir çözümdür.
 
 ---
 
@@ -21,7 +21,7 @@ Türkiye'de yaygın olarak paylaşılan standart GoodbyeDPI scriptleri (`turkey_
 
 ---
 
-## ⚡ GameSafe Edition Nasıl Çözüyor?
+## ⚡ Safe Edition Nasıl Çözüyor?
 
 * 🎯 **Özel Blacklist Modu:** GoodbyeDPI **yalnızca** `blacklist.txt` içerisindeki yasaklı platformların paketlerini parçalar. Oyunlarınız, Steam, bankalarınız ve diğer tüm internetiniz **%100 orijinal, gecikmesiz ve el değmemiş** kalır.
 * 🌐 **Quad9 Güvenli DNS (Port 9953):** Türk Telekom / Superonline / Vodafone tarafından uygulanan standart Port 53 DNS engeli, **Quad9'un özel 9953 portu** ile aşılır. Yandex gibi trafiği Rusya'ya yönlendirmez; Türkiye/Avrupa sunucuları üzerinden en düşük gecikmeyle çalışır.
@@ -93,4 +93,5 @@ GoodbyeDPI servisini tamamen kaldırmak ve tüm ağ ayarlarınızı orijinal fab
 ## 📜 Teşekkür & Lisans
 
 * [ValdikSS](https://github.com/ValdikSS/GoodbyeDPI) - GoodbyeDPI projesinin geliştiricisi.
+* [cagritaskn] (https://github.com/cagritaskn/GoodbyeDPI-Turkey) GoodbyeDPI Turkey projesinin geliştiricisi.
 * [Quad9](https://www.quad9.net/) - Bağımsız ve gizlilik odaklı DNS altyapısı.
