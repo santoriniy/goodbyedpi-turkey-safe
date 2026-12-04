@@ -2,7 +2,7 @@
 chcp 65001 >nul
 color 09
 mode con: cols=65 lines=32
-title SantoDPI Turkey GameSafe - Kurulum
+title SantoDPI Turkey Safe - Kurulum
 
 :: Yonetici yetkisi kontrolu ve otomatik yetki isteme
 net session >nul 2>&1
