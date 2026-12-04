@@ -93,5 +93,5 @@ GoodbyeDPI servisini tamamen kaldırmak ve tüm ağ ayarlarınızı orijinal fab
 ## 📜 Teşekkür & Lisans
 
 * [ValdikSS](https://github.com/ValdikSS/GoodbyeDPI) - GoodbyeDPI projesinin geliştiricisi.
-* [cagritaskn] (https://github.com/cagritaskn/GoodbyeDPI-Turkey) GoodbyeDPI Turkey projesinin geliştiricisi.
+* [cagritaskn](https://github.com/cagritaskn/GoodbyeDPI-Turkey) - GoodbyeDPI Turkey projesinin geliştiricisi.
 * [Quad9](https://www.quad9.net/) - Bağımsız ve gizlilik odaklı DNS altyapısı.
