@@ -1,0 +1,81 @@
+# ========================================================
+# SantoDPI Turkey - Blacklist
+# Sadece bu listedeki siteler DPI filtresine alinir.
+# Oyunlar bankalar ve diger siteler
+# Bu listede olmadigi icin ASLA etkilenmez / bozulmaz.
+# Ayrıca istenirse kolayca DPI filtresine alınacak site eklenebilir.
+# ========================================================
+
+# --- [1] Discord ---
+discord.com
+discordapp.com
+discordapp.net
+discord.gg
+discord.media
+discordcdn.com
+discord.co
+discord.design
+discord-attachments-uploads-prd.storage.googleapis.com
+dis.gd
+gateway.discord.gg
+status.discord.com
+discord.com/developers/applications
+# --- [2] Roblox ---
+roblox.com
+rbxcdn.com
+robloxlabs.com
+rbxtrk.com
+rbx.com
+
+# --- [3] Kitap / Medya / Haber ---
+wattpad.com
+wattpad.net
+dw.com
+dwturkish.com
+dw-turkish.com
+
+# --- [4] Abonelik / Sosyal Platformlar ---
+onlyfans.com
+fansly.com
+
+# --- [5] Dosya Paylasim / Kod / Bilgi ---
+pastebin.com
+4shared.com
+wikileaks.org
+wikileaks.com
+
+# --- [6] Torrent ^& Dizin Siteleri ---
+thepiratebay.org
+piratebay.party
+thepiratebay.zone
+1337x.to
+1337x.st
+1337x.ws
+1337x.eu
+1337x.se
+1337x.is
+rarbg.to
+rarbg.is
+rarbggo.org
+rarbgprx.org
+rarbgmirrors.com
+limetorrents.lol
+limetorrents.pro
+limetorrents.co
+limetorrents.info
+
+# --- [7] Yetiskin / Adult Siteler ---
+pornhub.com
+phncdn.com
+xvideos.com
+xvideos-cdn.com
+xnxx.com
+xnxx-cdn.com
+redtube.com
+youporn.com
+brazzers.com
+bangbros.com
+realitykings.com
+anabolic.com
+anabolicvideo.com
+shanesworld.com
